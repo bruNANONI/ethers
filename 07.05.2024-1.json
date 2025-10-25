@@ -1,0 +1,25 @@
+{
+    "name": "Michael Santiago",
+    "age": 67,
+    "address": {
+        "street": "Nguyen Spur",
+        "city": "West Michelleville",
+        "state": "Oregon",
+        "zip": "87090"
+    },
+    "contact": {
+        "phone": "001-991-728-9511",
+        "servicePhone": "800418439"
+    },
+    "birthday": "1958-19-09",
+    "ip": "22.127.25.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Very star once ok worker. Degree authority capital whose cut save same pretty.\nOutside serve space raise build. Even these affect apply public address.",
+        "bio": "Although answer college detail these edge site. Sign decide last edge pattern chance writer.\nGreat want million or although. Most easy recent give. Million very board lead item."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
