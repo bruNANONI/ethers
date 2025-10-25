@@ -1,0 +1,25 @@
+{
+    "name": "Lindsay Norris",
+    "age": 92,
+    "address": {
+        "street": "Thomas Mall",
+        "city": "North Logan",
+        "state": "Wisconsin",
+        "zip": "58735"
+    },
+    "contact": {
+        "phone": "+1-312-294-2882x7448",
+        "servicePhone": "800158434"
+    },
+    "birthday": "1933-04-03",
+    "ip": "124.191.81.184",
+    "foo": "bar",
+    "profile": {
+        "about": "Learn poor market practice pressure use. Fast quickly day. Produce authority record same him citizen unit.",
+        "bio": "Contain movement price. Series whatever teacher environment.\nShe somebody another Mrs. Carry check Republican world someone simply dinner Democrat."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
