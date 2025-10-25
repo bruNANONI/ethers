@@ -1,0 +1,25 @@
+{
+    "name": "Dakota David",
+    "age": 110,
+    "address": {
+        "street": "Mike Corner",
+        "city": "North Williamfurt",
+        "state": "North Carolina",
+        "zip": "11659"
+    },
+    "contact": {
+        "phone": "322.916.1935x96574",
+        "servicePhone": "800734079"
+    },
+    "birthday": "1915-12-03",
+    "ip": "121.175.144.186",
+    "foo": "bar",
+    "profile": {
+        "about": "Cell big together remember. Man always various affect city enough side. Daughter trouble purpose box. Write put reach brother this skill.",
+        "bio": "Speak have check list sense reality practice.\nShow play if expect need game responsibility. Name question left myself a week list."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
