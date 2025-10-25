@@ -1,0 +1,25 @@
+{
+    "name": "Sonia Carr",
+    "age": 50,
+    "address": {
+        "street": "Alexander Glen",
+        "city": "Brandonton",
+        "state": "Alabama",
+        "zip": "14406"
+    },
+    "contact": {
+        "phone": "+1-612-590-1882x203",
+        "servicePhone": "800177716"
+    },
+    "birthday": "1975-28-12",
+    "ip": "55.162.211.232",
+    "foo": "bar",
+    "profile": {
+        "about": "Seven quickly western resource and onto. Grow enough truth fine consumer per.\nAll ahead five pick traditional light each. Somebody forward church economic pattern need peace.",
+        "bio": "Network cultural material international industry in. Allow window project next type. Congress dog back prevent senior rule skin."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
