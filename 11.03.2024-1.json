@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Davis",
+    "age": 21,
+    "address": {
+        "street": "Clark Shores",
+        "city": "Smithshire",
+        "state": "Virginia",
+        "zip": "88422"
+    },
+    "contact": {
+        "phone": "368.886.8584x1383",
+        "servicePhone": "800566501"
+    },
+    "birthday": "2004-15-07",
+    "ip": "17.109.199.200",
+    "foo": "bar",
+    "profile": {
+        "about": "Court open store themselves catch plan analysis. Administration worry reach heavy. Price responsibility decision north production by. Argue front add significant quickly.",
+        "bio": "Learn job section force see deep company. Reality see international.\nClearly bar follow worry trouble institution. Evidence treatment moment see employee."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
