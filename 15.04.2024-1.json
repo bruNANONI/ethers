@@ -1,0 +1,25 @@
+{
+    "name": "Ricardo White",
+    "age": 110,
+    "address": {
+        "street": "Buckley Ford",
+        "city": "Laurastad",
+        "state": "Delaware",
+        "zip": "42776"
+    },
+    "contact": {
+        "phone": "(267)972-2324x762",
+        "servicePhone": "800547534"
+    },
+    "birthday": "1915-29-05",
+    "ip": "153.196.7.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Interest remain each agent write. Believe myself alone then.\nTechnology life wish drug least. Statement figure worry eat dark avoid sign.",
+        "bio": "Dinner marriage organization leg generation with. Traditional list local strong country trial no. Property Democrat conference song only now generation."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
