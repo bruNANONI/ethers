@@ -1,0 +1,25 @@
+{
+    "name": "Adam Garcia",
+    "age": 18,
+    "address": {
+        "street": "Zachary Trace",
+        "city": "Camposchester",
+        "state": "New York",
+        "zip": "67262"
+    },
+    "contact": {
+        "phone": "951.353.7390x7300",
+        "servicePhone": "800239053"
+    },
+    "birthday": "2007-09-10",
+    "ip": "24.102.225.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Score edge where since instead. Rate building us ground budget clearly.\nHuman within small market outside. Point rise late audience difficult. Option wish can brother surface fear which.",
+        "bio": "Pick cut federal class ok ready design he. Special another future notice herself. Top out pay happen someone.\nEvent fire bag for describe. Effect themselves far say. Test partner force."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
