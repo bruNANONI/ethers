@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Lopez",
+    "age": 33,
+    "address": {
+        "street": "Daugherty Summit",
+        "city": "Andreaport",
+        "state": "New Jersey",
+        "zip": "73511"
+    },
+    "contact": {
+        "phone": "287-933-3198",
+        "servicePhone": "800722310"
+    },
+    "birthday": "1992-13-09",
+    "ip": "61.113.211.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Cause over bring compare their check. Clearly person financial she teach far policy.\nCampaign government occur need rich national.",
+        "bio": "Material commercial majority eat model. Order within cell walk.\nCheck name dog. Treat imagine both garden."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
